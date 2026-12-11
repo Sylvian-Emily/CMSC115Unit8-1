@@ -63,16 +63,20 @@ be fixed as well, making it go from int sum = 1 to int sum = 0 for the initializ
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+-Only 1 test failed, the testSumRangeReversed. Its expected was 15, but returned 0.
 
 ## What was the issue in the code?
--
+-The issue was that the code was exiting without running the loop because in reverse, the start > end which returns 0.
 
 ## What change did you make to fix it?
--
+-I added an if statement check before the for loop to check if the int start is larger than int end. Using an
+int temp, I added a swap when start > end so the for loop doesn't exit and return 0 when it shouldn't.
 
 ## How did the tests help guide your fix?
--
+-How did the tests help guide your fix?
+-The tests helped by letting me see that the for loop was correct, but when facing a reversed order of numbers it failed.
+After careful thought, I realized I had to add a switch for when start is greater than end, which fixes the
+problem when the numbers are reversed.
 
 ---
 
