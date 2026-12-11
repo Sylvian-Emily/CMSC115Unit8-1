@@ -42,16 +42,21 @@ change the returned results. And when the 90 still provided "Meet" I realized it
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+-All the Task2Test tests testEmpty(), testOddNumbers(), and testSumEvenNumbers() were all failing.
 
 ## What was the issue in the code?
--
+-sum was initialized as 1 instead of 0 in the beginning, making the result 1 + sum of all numbers. i was also <=
+values.length, which when run means that an invalid index is going into values.
 
 ## What change did you make to fix it?
--
+-sum was changed from being initialized from 1 to 0 to make the sum correct on return and the = was removed from <= to
+make sure the last loop isn't an invalid index.
 
 ## How did the tests help guide your fix?
--
+-The first test indicated that the index was out of bounds for length in each test. That showed that the loop had an
+error with an <= instead of just < against the length of the array. The second test, showed the index out of bounds
+fixed, but that the sum was returning wrong by 1. That showed to me that the int sum was initialized wrong, and had to
+be fixed as well, making it go from int sum = 1 to int sum = 0 for the initialization.
 
 ---
 
