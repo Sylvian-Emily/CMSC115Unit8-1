@@ -83,26 +83,37 @@ problem when the numbers are reversed.
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+-The second task, sumEvenNumbers method. It was the easiest for me as I immediately noticed that sum was initialized
+wrong and that the i was <= values.length, which means that i can be the length of the array, which returns an out-of-
+bounds error.
 
 ## Which task was the most difficult? Why?
--
+-The third task, sumRange method. It was the hardest for me, as I wasn't quite understanding how to make the reversed
+order work without making the other tests fail. I had forgotten about the if statement swap that you can do with an int
+temp until going back in zyBooks and looking at the reversing an array chapter again. So while the fix was simple, I had
+forgotten about it. I need to do more practice with arrays and reversing them to remember how to do it.
 
 ## How did Git help you track your progress through the debugging process?
--
+-Git helped me track what I had done and make backup files for if something went wrong and I needed to return to
+previous code to check what I had done.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+-Small frequent commits lets you and others go back and see what was changed so you can review what you did as you do it.
+Its very useful and important, especially if working in a team, or having to leave your code for a bit. This lets you
+what you were doing and can continue without having to reread the entire code again to find your place
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+-The Junit tests were very helpful as they gave me inputs to test with what is expected of each. This let me go back into
+each method one by one without having to run the entire program each time to find and fix the errors in the codes.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+-My final change to the program was to change the getGrade method to have >= 80 so that the test passed in zyBooks which
+wants a score of 80 to return "Meets" while the JUnit tests wanted 80 to return "Does Not Meet".
 
 ## Why is it useful to document your work after completing a programming task?
--
+-Documenting your work is important because it allows others to see what your code does when adding to bigger projects.
+It also allows you to return to your project and know what it does and what you added and changed.
